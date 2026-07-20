@@ -12,15 +12,15 @@ build: [
 ]
 depends: [
   "ocaml" {>= "5.5.0"}
-  "async"
-  "async_unix"
-  "core"
-  "core_kernel"
-  "core_unix"
-  "ppx_jane"
+  "async" {>= "v0.18~" & < "v0.19~"}
+  "async_unix" {>= "v0.18~" & < "v0.19~"}
+  "core" {>= "v0.18~" & < "v0.19~"}
+  "core_kernel" {>= "v0.18~" & < "v0.19~"}
+  "core_unix" {>= "v0.18~" & < "v0.19~"}
+  "ppx_jane" {>= "v0.18~" & < "v0.19~"}
   "cohttp" {>= "6.2.1"}
   "cohttp-async" {>= "2.5.7" & < "3.0.0" | >= "5.1.1" & < "6.0.0"}
-  "dune"         {>= "3.17.0"}
+  "dune" {>= "3.17.0"}
   "uri" {>= "4.4.0"}
 ]
 available: arch != "x86_32"
